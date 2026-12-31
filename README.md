@@ -4,6 +4,18 @@ A polished, responsive **React + TypeScript admin dashboard UI starter** with re
 
 <p align="center"><strong>Modern dashboard · Responsive · Search & sorting · Sample detail forms · React · TypeScript</strong></p>
 
+## Screenshots
+
+### Dashboard overview
+
+![DevUtilityKits Admin Panel dashboard overview](screenshots/dashboard-overview.webp)
+
+### Dashboard preview (alternate capture)
+
+![DevUtilityKits Admin Panel dashboard preview](screenshots/dashboard-overview-alternate.webp)
+
+> Screenshots show the sample dashboard UI with illustrative data. The Login page is a separate full-screen view and is not shown in these dashboard captures.
+
 ## Sample pages
 
 - **Overview** — KPI cards, performance chart, project preview, and activity feed.
@@ -18,6 +30,36 @@ A polished, responsive **React + TypeScript admin dashboard UI starter** with re
 - **Responsive navigation** — desktop sidebar and mobile drawer, plus sample sign-out navigation.
 
 All records are **illustrative frontend demo data**. Search, status filters, sorting, form controls, FAQ search, and preference toggles work locally in the browser. There is no API, database, real authentication, real security monitoring, or persistent save functionality included. All analytics, sessions, customer/project/invoice records, and other page content are illustrative demo data.
+
+## Project file structure
+
+```text
+devutilitykits-admin-panel/
+├── index.html                 # Vite HTML entry
+├── package.json               # Scripts and dependencies
+├── vite.config.ts              # Vite configuration
+├── tsconfig.json               # TypeScript configuration
+├── LICENSE                     # MIT license (free to use)
+├── README.md                   # Setup, screenshots, page guide, and troubleshooting
+├── screenshots/
+│   ├── dashboard-overview.webp # Dashboard screenshot for README
+│   └── dashboard-overview-alternate.webp
+└── src/
+    ├── main.tsx                # React app entry point
+    ├── App.tsx                 # Dashboard shell, navigation, page views, and standalone LoginPage component
+    ├── styles.css              # Responsive dashboard and login styling
+    ├── vite-env.d.ts           # Vite and CSS type declarations
+    ├── components/
+    │   └── UI.tsx              # Shared UI components
+    └── data/
+        └── sample.ts           # Illustrative demo records
+```
+
+The Login screen is rendered separately from the dashboard shell in `src/App.tsx`: when Login is active, it returns the dedicated login layout directly, without the dashboard sidebar or topbar. The `LoginPage` component currently lives in `App.tsx` rather than a separate file.
+
+## License and cost
+
+This starter project is **free to use** and is released under the **MIT License**. You may use, copy, modify, distribute, and include it in personal or commercial projects, subject to the license notice and conditions. See the included `LICENSE` file.
 
 ## Tech stack
 
