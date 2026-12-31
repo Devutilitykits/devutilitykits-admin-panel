@@ -6,15 +6,19 @@ A polished, responsive **React + TypeScript admin dashboard UI starter** with re
 
 ## Screenshots
 
+### Standalone Login page
+
+![DevUtilityKits Admin Panel standalone login page](screenshots/login-page.webp)
+
+The login screen is a dedicated full-screen page. It does not display the dashboard sidebar, workspace menu, or top navigation.
+
 ### Dashboard overview
 
 ![DevUtilityKits Admin Panel dashboard overview](screenshots/dashboard-overview.webp)
 
-### Dashboard preview (alternate capture)
+The dashboard screenshot shows the workspace sidebar, top navigation, summary cards, performance chart, recent projects, and activity feed.
 
-![DevUtilityKits Admin Panel dashboard preview](screenshots/dashboard-overview-alternate.webp)
-
-> Screenshots show the sample dashboard UI with illustrative data. The Login page is a separate full-screen view and is not shown in these dashboard captures.
+> Screenshots use illustrative demo content and are included in the repository under `screenshots/`.
 
 ## Sample pages
 
@@ -42,8 +46,8 @@ devutilitykits-admin-panel/
 ├── LICENSE                     # MIT license (free to use)
 ├── README.md                   # Setup, screenshots, page guide, and troubleshooting
 ├── screenshots/
-│   ├── dashboard-overview.webp # Dashboard screenshot for README
-│   └── dashboard-overview-alternate.webp
+│   ├── login-page.webp         # Standalone login screen screenshot
+│   └── dashboard-overview.webp # Main dashboard screenshot
 └── src/
     ├── main.tsx                # React app entry point
     ├── App.tsx                 # Dashboard shell, navigation, page views, and standalone LoginPage component
