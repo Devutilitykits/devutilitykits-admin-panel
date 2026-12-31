@@ -56,6 +56,13 @@ npm run build
 npm run preview
 ```
 
+
+### Login and workspace branding demo
+
+- A dedicated **Login** screen is included and is directly accessible from the left sidebar under Preferences as **Login page**. The **Sign out** item also opens the sample login screen. Submitting the form returns to the dashboard; it is not real authentication.
+- **Settings → Workspace profile & branding** includes an editable **Title** field for the admin panel/workspace and an **Upload logo** control. Supported image formats include PNG, JPG/JPEG, SVG, WebP, and GIF. The selected logo displays a live preview and can be removed.
+- These branding controls currently use client-side component state only. To retain settings after refresh, connect them to local storage or your application API; do not use this demo login for production security.
+
 ## Troubleshooting common build errors
 
 ### 1. Missing React / JSX type definitions
@@ -188,3 +195,7 @@ Released under the MIT License. See `LICENSE`.
 ---
 
 Made for developers by **DevUtilityKits** · https://devutilitykits.com/
+
+
+### Dedicated Login Page
+The Login page opens as a standalone full-screen screen. It intentionally does not render the dashboard sidebar, workspace navigation, or top header. Use the **Login page** entry in the sidebar to preview it; the demo sign-in button returns to the Overview page. This is a UI demonstration only and does not provide real authentication.
